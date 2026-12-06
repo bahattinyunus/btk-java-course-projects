@@ -79,3 +79,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ---
 *Happy Coding!* 🚀
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
