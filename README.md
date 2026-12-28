@@ -1,5 +1,8 @@
 # BTK Akademi Java Course Projects ☕
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![BTK Java Course Banner](assets/btk-java-banner.png)
 
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)](https://www.java.com/)
